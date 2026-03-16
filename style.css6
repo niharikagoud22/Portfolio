@@ -1,0 +1,19 @@
+
+#bodyBack
+{
+      background-image: url("tree.jpg");
+      min-height:100vh;
+      background-repeat: no-repeat;
+      background-size: cover;
+      margin:auto;
+      background-position: center;
+}
+#text
+{
+height: 25vh;
+width: 95vw;
+  font-size: 50px;
+  text-align: center;
+  color: white;
+  background-color: rgb(7, 128, 175);
+}

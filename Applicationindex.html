@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>APPLICATION FORM</title>
+   <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <form>
+        <h2>STUDENT ADMISSSION FORM</h2>
+        <fieldset>
+            <legend>PERSONAL DETAILS</legend>
+            <label>FULL NAME</label>
+            <input type = "text" autofocus placeholder="enter full name" required>
+             <br>
+            <label>EMAIL</label>
+            <input type = "email" autofocus placeholder="enter email " required>
+            <br>
+            <label>PASSWORD</label>
+            <input type ="password"autofocus placeholder= "enter password" required>
+            <br>
+
+            <label>TELEPHONE NUMBER</label>
+<input type = "tel" pattern = "[0-9]{10}" autofocus placeholder="enter 10 digit number" required>
+<br>
+<label> DATE OF BIRTH</label>
+<input type = "date" autofocus placeholder = "enter date of birth "required>
+<br>
+<label>age</label>
+<input type = "number" min = "17" max = "16" autofocus placeholder="enter age" required>
+<br>
+ </fieldset>
+ <fieldset>
+    <label>COURSE</label><br>
+    <select required>
+        <option value ="" >select</option>
+        <option>BTECH</option>
+        <option>CSE</option>
+        <option>ECE</option>
+        <option>AI-DS</option>
+    </select>
+    <br>
+    <label>BRANCH</label><br>
+    <input type = "text" list="branches">
+    <datalist id = "branches">
+        <option>CSE</option>
+        <option>ECE</option>
+        <option>AI-DS</option>
+        <option>ARTS</option>
+    </datalist>
+    <br>
+    <label>PERCENTAGE</label><br>
+    <input type = "range"min = "40" max = "80">
+
+        </fieldset>
+       <button>select</button>
+       <button>cancel</button>
+    </form>

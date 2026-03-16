@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>KLH University</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .header {
+            text-align: center;
+            color: white;
+            padding: 25px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .main-container {
+            width: 80%;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 50% 50%;
+            gap: 20px;
+            padding-bottom: 40px;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            color: white;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        .card h2 {
+            margin-bottom: 10px;
+        }
+        .card p {
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+        .card-button {
+            padding: 10px 22px;
+            border: none;
+            border-radius: 20px;
+            background: linear-gradient(135deg, #ff758c, #ff7eb3);
+            color: white;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        .card-button:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        Welcome to KLH University – Excellence in Education
+    </div>
+    <div class="main-container">
+        <div class="card">
+            <h2>Computer Science</h2>
+            <p>Unlock your potential in technology and innovation.</p>
+            <button class="card-button">Learn More</button>
+        </div>
+        <div class="card">
+            <h2>Engineering</h2>
+            <p>Build the future with world-class engineering programs.</p>
+            <button class="card-button">Learn More</button>
+        </div>
+        <div class="card">
+            <h2>Business Studies</h2>
+            <p>Master leadership and business excellence.</p>
+            <button class="card-button">Learn More</button>
+        </div>
+        <div class="card">
+            <h2>Medicine</h2>
+            <p>Pursue a rewarding career in healthcare.</p>
+            <button class="card-button">Learn More</button>
+        </div>
+    </div>
+</body>
+</html>

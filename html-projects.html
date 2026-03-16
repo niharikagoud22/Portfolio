@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+    html, body {
+  height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #e3d2e6, #c753d6);
+}
+        h1 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #2d3a5f;
+        }
+     .container {
+     max-width: 1000px;
+     margin: 0 auto;
+     padding: 40px 20px; 
+}
+       .projects {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+        .last-row {
+    grid-column: span 3;      
+    display: flex;
+    justify-content: center;  
+    gap: 20px;
+}
+
+        .project-card {
+            background: white;
+            padding: 20px;
+            border-radius: 14px;
+            text-decoration: none;
+            color: #2d3a5f;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+            transition: 0.3s ease;
+        }
+
+        .project-card h3 {
+            margin: 0 0 8px;
+            font-size: 18px;
+        }
+
+        .project-card p {
+            font-size: 14px;
+            color: #666;
+        }
+
+        .project-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+            background: #6a9fd7;
+            color: white;
+        }
+
+        .project-card:hover p {
+            color: #f1f1f1;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>HTML Projects</h1>
+
+    <div class="projects">
+        <a href="Timetable.HTML" class="project-card">
+            <h3>📅 Time Table</h3>
+            <p>Structured academic schedule using tables</p>
+        </a>
+
+        <a href="ELPmart.html" class="project-card">
+            <h3>🛒 ELP Mart</h3>
+            <p>Basic e-commerce layout</p>
+        </a>
+        <a href="Image1.HTML" class="project-card">
+    <h3>💡 Motivation Card</h3>
+    <p>Inspirational card layout with modern design</p>
+    </a>
+
+        <a href="Table.HTML" class="project-card">
+            <h3>📊 Tables</h3>
+            <p>HTML table practice</p>
+        </a>
+
+        <a href="Temperature.HTML" class="project-card">
+            <h3>🌡 Temperature Converter</h3>
+            <p>Convert Celsius & Fahrenheit</p>
+        </a>
+
+        <a href="Listslinks.HTML" class="project-card">
+            <h3>🔗 Lists & Links</h3>
+            <p>HTML lists and anchor tags</p>
+        </a>
+
+        <a href="KLH.html" class="project-card">
+            <h3>🏫 KL University</h3>
+            <p>University webpage design</p>
+        </a>
+        <a href="PersonalProfile.HTML" class="project-card">
+            <h3>👤 Personal Profile</h3>
+            <p>User profile form</p>
+        </a>
+        
+      </div>
+    </div>
+</div>
+</body>
+</html>

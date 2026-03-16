@@ -1,0 +1,34 @@
+<!-- adding content dynamically to the document using dom model-->
+<!DOCTYPE html>
+<html lang = "en">
+<head>
+    <meta name = "viewport" content = "width = device-width, in-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<script>
+    //h1 element
+    const h1Element = document.createElement("h1");
+    h1Element.textContent = "DOM MANIPULATIONS";
+document.body.appendChild(h1Element);
+h1Element.id = "heading";
+h1Element.classList.add("main-heading");
+// p element
+const pElement = document.createElement("p");
+pElement.textContent = "hello my name is XYZ";
+document.body.appendChild(pElement);
+pElement.setAttribute("id","pvalue");
+// button element
+const buttonElement = document.createElement("button");
+buttonElement.textContent = "click me";
+document.body.appendChild(buttonElement);
+buttonElement.addEventListener("click",function(){
+document.body.style.backgroundColor = "green";
+h1Element.style.color = "red";
+pElement.style.color = "blue";
+});
+
+</script>
+</body>
+</html>

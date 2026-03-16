@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+   html, body {
+    margin: 0;
+}
+body {
+    background: linear-gradient(135deg, #f1c6f1, #c77dff);
+    background-attachment: fixed;
+}
+        h1 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #2d3a5f;
+        }
+     .container {
+     max-width: 1000px;
+     margin: 0 auto;
+     padding: 40px 20px; 
+}
+      .projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+    justify-content: center;
+}
+ .last-row {
+    grid-column: span 3;      
+    display: flex;
+    justify-content: center;  
+    gap: 20px;
+}
+
+        .project-card {
+            background: white;
+            padding: 20px;
+            border-radius: 14px;
+            text-decoration: none;
+            color: #2d3a5f;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+            transition: 0.3s ease;
+        }
+
+        .project-card h3 {
+            margin: 0 0 8px;
+            font-size: 18px;
+        }
+
+        .project-card p {
+            font-size: 14px;
+            color: #666;
+        }
+
+        .project-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+            background: #6a9fd7;
+            color: white;
+        }
+
+        .project-card:hover p {
+            color: #f1f1f1;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>CSS Projects</h1>
+
+    <div class="projects">
+
+   <a href="ABCRestaurant.html" class="project-card">
+    <h3>🍽️ Restaurant Page</h3>
+    <p>Food website layout with menu and styling</p>
+
+<a href="Bookstrap.html" class="project-card">
+    <h3>🎨 Bootstrap Demo</h3>
+    <p>Responsive layout using Bootstrap components</p>
+</a>
+
+<a href="Animations.html" class="project-card">
+    <h3>✨ CSS Animation</h3>
+    <p>Creative animations using keyframes and transitions</p>
+</a>
+
+<a href="Chatindex.html" class="project-card">
+    <h3>💬 Chat </h3>
+    <p>Chat interface design using HTML & CSS</p>
+</a>
+
+<a href="Applicationindex.html" class="project-card">
+    <h3>📝 Student Application Form</h3>
+    <p>Styled form layout with input validation design</p>
+</a>
+
+<a href="RestaurantMenu.html" class="project-card">
+    <h3>📋 Menu Card</h3>
+    <p>Restaurant menu card with clean UI</p>
+</a>
+
+<a href="ELPmart.html" class="project-card">
+    <h3>🛍️ ELP Mart</h3>
+    <p>E-commerce product page using CSS styling</p>
+</a>
+<a href="Sematic Tags.html" class="project-card">
+    <h3>🧱 Semantic Tags</h3>
+    <p>Webpage structure using semantic HTML elements</p>
+</a>
+</div>
+</div>
+    </div>
+    </div>
+</div>
+</body>
+</html>
